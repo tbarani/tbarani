@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?v=5&type=waving&color=0d1117&height=200&section=header" width="100%"/>
 
-### 👋 Hi, I'm Tommaso Barani
-
 **Computational Scientist @ CEA** | IRESNE, DEC · Cadarache, France
 
 *Phase-field & fuel performance modelling*
