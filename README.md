@@ -14,7 +14,7 @@
 
 I develop high-performance computing tools for nuclear science:
 phase-field microstructure evolution, FFT-based homogenization, and
-fission gas release modelling for LOCA-like transients.
+fission gas release modelling for LOCA-like transients targeting fuel performance codes. 
 
 ## Technologies
 
