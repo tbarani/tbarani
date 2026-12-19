@@ -10,13 +10,13 @@
 
 ---
 
-## 🔬 About Me
+## About Me
 
 I develop high-performance computing tools for nuclear science:
 phase-field microstructure evolution, FFT-based homogenization, and
 fission gas release modelling for LOCA-like transients.
 
-## 🛠️ Technologies
+## Technologies
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge/logo=c%2B%2B/logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python/logoColor=white)
@@ -24,7 +24,7 @@ fission gas release modelling for LOCA-like transients.
 ![Kokkos](https://img.shields.io/badge/Kokkos-E34F26?style=for-the-badge)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge/logo=cmake/logoColor=white)
 
-## 📂 Featured Projects
+## Featured Projects
 
 | Project | Description |
 |---------|-------------|
@@ -32,7 +32,7 @@ fission gas release modelling for LOCA-like transients.
 | [**operahpc_tfgr**](https://github.com/tbarani/operahpc_tfgr) | FGR model for LOCA-like transients from the HBS (OperaHPC Euratom project) |
 | [**operahpc-fpcschool**](https://github.com/tbarani/operahpc-fpcschool) | Teaching material for the Fuel Performance Codes school (OperaHPC Euratom) |
 
-## 🤝 Open Source Contributions
+## Open Source Contributions
 
 | Project | Role | Description |
 |---------|------|-------------|
@@ -40,7 +40,7 @@ fission gas release modelling for LOCA-like transients.
 | [**mm-opera-hpc**](https://github.com/rprat-pro/mm-opera-hpc) | Contributor | Test cases implemented as part of the OperaHPC project |
 | [**MFEM/MGIS**](https://github.com/thelfer/mfem-mgis) | Contributor | C++ library coupling MFEM and MGIS for HPC nonlinear thermo-mechanics simulations based on MFront behaviours |
 
-## 📫 Contact
+## Contact
 
 - **Email**: tommaso.barani@cea.fr
 - **GitHub**: [github.com/tbarani](https://github.com/tbarani)
